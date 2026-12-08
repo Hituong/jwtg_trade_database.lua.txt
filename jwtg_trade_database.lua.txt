@@ -5,6 +5,8 @@ return {
         terrestres = {
             no_hibridos = {
                 carnivoros = {
+                    {"Indominus Toy",
+"801928164",  "0"},
                     {"Megalania",
 "-551531800", "0"},
                     {"Sarcosaurus", "-1688933361", "0"},
