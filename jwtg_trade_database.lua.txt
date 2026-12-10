@@ -684,6 +684,8 @@ return {
         }
     },
     fragmentos = {
+        {"Gallimimus Share","1365354040",
+"10"},
         {"Purusssaurus Shard","1387652168",
 "10"},
         {"Triceratops Shard", "-670191440", "10"},
@@ -696,6 +698,10 @@ return {
         {"Alanqa Shard", "669609303", "10"}
     },
     sadn = {
+        {Meiolania S-DNA", "-2133883974",
+"12"},
+        {"Blue S-DNA", "-1640810987",
+"12"},
         {"Sonorasaurus S-DNA", "-785679876", "12"},
         {"Tapejara S-DNA", "-69653029", "12"},
         {"Kentrosaurus S-DNA", "1025144099", "12"},
