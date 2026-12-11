@@ -684,6 +684,8 @@ return {
         }
     },
     fragmentos = {
+        {Spinosaurus Shard","-1232845953",
+"10"},
         {"Gallimimus Shard","1365354040",
 "10"},
         {"Purusssaurus Shard","1387652168",
